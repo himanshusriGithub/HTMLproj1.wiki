@@ -1,4 +1,4 @@
-# # HTML Beginner
+# HTML Beginner
 This is based on how a beginner can easily learn HTML(Hyper Text Markup Language) . In this blog  beginner can easily understand how to design websites . Collection of web pages form a webiste. HTML  is a text-based approach to describing how content contained within an HTML file is structured. This markup tells a web browser how to display the text, images and other forms of multimedia on a webpage.      
          When I started HTML I thought that it would take nearby one week,but its was completed in only two days.I started HTML from beginning without having no knowledge of HTML,I only knew that I can learn it easily.If you learned HTML then definitely you will enjoy your work.  
 #   For a beginner to develop a website we must follow the following :
